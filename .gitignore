@@ -1,0 +1,13 @@
+# Ignore virtual environment
+.venv/
+__pycache__/
+*.pyc
+.vscode
+
+# Ignore data and checkpoints
+data/
+*.csv
+*.ipynb_checkpoints/
+
+# Ignore OS files
+.DS_Store
